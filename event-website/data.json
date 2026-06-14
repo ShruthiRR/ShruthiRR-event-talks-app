@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to AI",
+    "speakers": ["Alice Smith"],
+    "category": ["AI", "Tech"],
+    "duration": "1 hour",
+    "description": "An overview of modern AI techniques.",
+    "start_time": "10:00 AM"
+  },
+  {
+    "id": 2,
+    "title": "Deep Learning Fundamentals",
+    "speakers": ["Bob Jones"],
+    "category": ["AI", "Deep Learning"],
+    "duration": "1 hour",
+    "description": "Deep dive into neural networks.",
+    "start_time": "11:10 AM"
+  },
+  {
+    "id": 3,
+    "title": "Web Performance Optimization",
+    "speakers": ["Charlie Brown", "Diana Prince"],
+    "category": ["Web", "Optimization"],
+    "duration": "1 hour",
+    "description": "Make your web apps blazing fast.",
+    "start_time": "12:20 PM"
+  },
+  {
+    "id": 4,
+    "title": "Cloud Native Architecture",
+    "speakers": ["Eve Adams"],
+    "category": ["Cloud", "Architecture"],
+    "duration": "1 hour",
+    "description": "Designing for the cloud.",
+    "start_time": "2:20 PM"
+  },
+  {
+    "id": 5,
+    "title": "Cybersecurity Best Practices",
+    "speakers": ["Frank Wright"],
+    "category": ["Security"],
+    "duration": "1 hour",
+    "description": "Securing your digital assets.",
+    "start_time": "3:30 PM"
+  },
+  {
+    "id": 6,
+    "title": "The Future of Quantum Computing",
+    "speakers": ["Grace Hopper"],
+    "category": ["Quantum", "Tech"],
+    "duration": "1 hour",
+    "description": "Quantum computing beyond the hype.",
+    "start_time": "4:40 PM"
+  }
+]
